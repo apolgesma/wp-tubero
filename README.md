@@ -118,7 +118,8 @@ node tests/section-shots.mjs             # screenshots of each section → scree
 | Signature scroll story | Done |
 | Creative-director review and fixes | Done |
 | Remaining homepage sections | Done |
-| Static Netlify preview, `netlify.toml`, theme `screenshot.png` | Not started |
+| Theme `screenshot.png` | Done |
+| Static Netlify preview, `netlify.toml` | Not started |
 
 [PLAN.md](PLAN.md) holds the full brief, the decisions made so far, and what hasn't been checked yet (Safari/iOS and Firefox).
 
