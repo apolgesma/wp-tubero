@@ -2,6 +2,7 @@
 /*
 !/.gitignore
 !/PLAN.md
+!/README.md
 !/package.json
 !/package-lock.json
 !/playwright.config.mjs
