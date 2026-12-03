@@ -1,0 +1,22 @@
+# Only the Tubero theme and its project files are tracked; WordPress itself is not.
+/*
+!/.gitignore
+!/PLAN.md
+!/package.json
+!/package-lock.json
+!/playwright.config.mjs
+!/tests/
+!/screenshots/
+!/wp-content/
+/wp-content/*
+!/wp-content/themes/
+/wp-content/themes/*
+!/wp-content/themes/tubero/
+
+# Never commit
+wp-config.php
+debug.log
+node_modules/
+test-results/
+playwright-report/
+.env
