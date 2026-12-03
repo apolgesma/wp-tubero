@@ -1,0 +1,20 @@
+{
+	"version": "0.3.0",
+	"preload": [
+		"assets/fonts/archivo-latin-wdth-normal.woff2",
+		"assets/fonts/ibm-plex-mono-latin-500-normal.woff2"
+	],
+	"styles": {
+		"tubero-base": { "src": "assets/css/base.css", "deps": [], "scope": "global" },
+		"tubero-story": { "src": "assets/css/story.css", "deps": [ "tubero-base" ], "scope": "front" },
+		"tubero-sections": { "src": "assets/css/sections.css", "deps": [ "tubero-base" ], "scope": "front" }
+	},
+	"scripts": {
+		"tubero-gsap": { "src": "assets/vendor/gsap/gsap.min.js", "deps": [], "scope": "front" },
+		"tubero-gsap-scrolltrigger": { "src": "assets/vendor/gsap/ScrollTrigger.min.js", "deps": [ "tubero-gsap" ], "scope": "front" },
+		"tubero-gsap-scrollto": { "src": "assets/vendor/gsap/ScrollToPlugin.min.js", "deps": [ "tubero-gsap" ], "scope": "front" },
+		"tubero-story": { "src": "assets/js/story.js", "deps": [ "tubero-gsap", "tubero-gsap-scrolltrigger", "tubero-gsap-scrollto" ], "scope": "front" },
+		"tubero-site": { "src": "assets/js/site.js", "deps": [], "scope": "global" },
+		"tubero-sections": { "src": "assets/js/sections.js", "deps": [ "tubero-site" ], "scope": "front" }
+	}
+}
